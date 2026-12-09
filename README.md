@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36090396/README.md)
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Sanjay%20Kushwaha&fontSize=70&animation=twinkling" alt="Sanjay Kushwaha profile header" />
 </p>
