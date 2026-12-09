@@ -1,4 +1,5 @@
-[README (2).md](https://github.com/user-attachments/files/36090176/README.2.md)
+[README.md](https://github.com/user-attachments/files/36090396/README.md)
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Sanjay%20Kushwaha&fontSize=70&animation=twinkling" alt="Sanjay Kushwaha profile header" />
 </p>
@@ -26,32 +27,69 @@
   <a href="https://github.com/codewithsanju-ai/codewithsanju-ai">
     <img src="https://img.shields.io/badge/profile%20repo-README-a78bfa?style=flat-square&logo=github" alt="Profile repository badge" />
   </a>
-  <a href="mailto:kushwahasanjay1026@gmail.com">
+  <a href="./docs/pages/COLLAB.md">
     <img src="https://img.shields.io/badge/open%20to-collaboration-f59e0b?style=flat-square" alt="Open to collaboration" />
   </a>
 </p>
 
+
 <p align="center">
-  <a href="https://github.com/codewithsanju-ai?tab=repositories"><b>Projects</b></a>
+  <img src="./docs/assets/svg/system/start_here_control_surface.svg" width="92%" alt="Start Here control surface linking the README to projects, LinkedIn, and contact" />
+</p>
+
+<p align="center">
+  <a href="./docs/pages/PROJECTS.md"><b>Projects</b></a>
   &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/kushwaha-sanjay/"><b>LinkedIn</b></a>
   &nbsp;|&nbsp;
-  <a href="mailto:kushwahasanjay1026@gmail.com"><b>Contact</b></a>
+  <a href="./docs/pages/COLLAB.md"><b>Collaboration</b></a>
 </p>
 
-[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/codewithsanju-ai)
+[![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/codewithsanju-ai)
 
-<!-- About -->
-<h3 align="center">👨‍💻 About Me</h3>
+<!-- Title -->
+<p align="center">
+  <img src="./docs/assets/svg/pages/system_access_title.svg" width="100%" alt="Project access section title" />
+</p>
 
 <p align="center">
-  <samp>
-    BCA graduate and current student at <b>Red &amp; White Institute</b>, based in <b>Surat, Gujarat</b>.<br>
-    Currently learning <b>Data Science, AI &amp; Machine Learning</b>, with a background in full-stack web development.
-  </samp>
+
+<a href="https://github.com/codewithsanju-ai?tab=repositories">
+  <img width="82%" src="./docs/assets/svg/system/portal_main.svg" alt="Sanjay Data Science portal" />
+</a>
+
 </p>
 
-[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/codewithsanju-ai)
+<p align="center">
+
+<a href="https://github.com/codewithsanju-ai/world_happiness_analysis">
+  <img width="32%" src="./docs/assets/svg/system/world_happiness.svg" alt="World Happiness Analysis" />
+</a>
+<a href="https://github.com/codewithsanju-ai/pandas-visualizer">
+  <img width="32%" src="./docs/assets/svg/system/pandas_visualizer.svg" alt="Pandas Visualizer" />
+</a>
+<a href="https://github.com/codewithsanju-ai/Analyzer-project-numpy">
+  <img width="32%" src="./docs/assets/svg/system/numpy_analyzer.svg" alt="NumPy Analyzer" />
+</a>
+
+</p>
+
+<p align="center">
+  <a href="./docs/pages/PROJECTS.md">
+    <img width="34%" src="./docs/assets/svg/system/explore_projects_button.svg" alt="Explore Projects" />
+  </a>
+</p>
+
+
+[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/codewithsanju-ai)
+
+<p align="center">
+  <img src="./docs/assets/svg/pages/core_profile.svg" width="100%" alt="Core profile panel" />
+</p>
+
+
+[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/codewithsanju-ai)
+
 
 # 🛠 Technologies, Projects, and Domains
 
@@ -91,16 +129,8 @@
     <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="32" alt="SQLite"/></td>
     <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" alt="Git"/></td>
     <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" alt="GitHub"/></td>
-    <td align="center"></td>
   </tr>
 </table>
-
-<br>
-
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn" />
 
 </td>
 
@@ -110,18 +140,10 @@
 <h3>🧪 Projects</h3>
 <br>
 
-<div align="left">
-  <b><a href="https://github.com/codewithsanju-ai/world_happiness_analysis">🌍 World Happiness Analysis</a></b><br>
-  <sub>Happiness scores and economic, social, health and freedom indicators across countries.</sub><br>
-  <sub><code>Python</code> <code>Pandas</code> <code>Seaborn</code></sub>
-  <br><br>
-  <b><a href="https://github.com/codewithsanju-ai/pandas-visualizer">📈 Pandas Visualizer</a></b><br>
-  <sub>Menu-driven sales data analysis: cleaning, statistics, pivot tables and charts.</sub><br>
-  <sub><code>Python</code> <code>Pandas</code> <code>Matplotlib</code></sub>
-  <br><br>
-  <b><a href="https://github.com/codewithsanju-ai/Analyzer-project-numpy">🔢 NumPy Analyzer</a></b><br>
-  <sub>Interactive command-line app for practicing NumPy array operations.</sub><br>
-  <sub><code>Python</code> <code>NumPy</code></sub>
+<div style="width:220px;">
+  <a href="docs/pages/PROJECTS.md">
+    <img src="docs/assets/svg/pages/projects_panel.svg" width="220" alt="Projects navigation panel">
+  </a>
 </div>
 
 </td>
@@ -132,21 +154,10 @@
 <h3>🧠 Domains</h3>
 <br>
 
-<div align="left">
-  📊 <b>Data Analysis</b><br>
-  <sub>Pandas, NumPy, Excel</sub>
-  <br><br>
-  📉 <b>Data Visualization</b><br>
-  <sub>Matplotlib, Seaborn, Power BI, Tableau</sub>
-  <br><br>
-  🤖 <b>AI / ML (learning)</b><br>
-  <sub>Data science foundations</sub>
-  <br><br>
-  🌐 <b>Web Development</b><br>
-  <sub>React, Node.js, Express.js, PHP</sub>
-  <br><br>
-  🗄 <b>Databases</b><br>
-  <sub>SQL, PostgreSQL, MongoDB, SQLite</sub>
+<div style="width:220px;">
+    <a href="docs/pages/DOMAINS.md">
+        <img src="docs/assets/svg/pages/domains_panel.svg" width="220" alt="Domains navigation panel">
+    </a>
 </div>
 
 </td>
@@ -154,9 +165,10 @@
 </tr>
 </table>
 
-[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/codewithsanju-ai)
+[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/codewithsanju-ai)
 
 ### 📊 Vital Statistics
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=codewithsanju-ai&theme=radical" alt="Streak" />
@@ -170,13 +182,13 @@
   <img src="https://komarev.com/ghpvc/?username=codewithsanju-ai&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Views" />
 </p>
 
-[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/codewithsanju-ai)
+[![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/codewithsanju-ai)
 
 <table width="100%" border="0" cellspacing="10" cellpadding="0">
 <tr>
 
 <!-- LEFT: COLLAB -->
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h2>🤝 Collaboration</h2>
 
@@ -190,12 +202,24 @@ I’m open to collaborating on:
 
 </td>
 
+<!-- MIDDLE: PANEL -->
+<td width="34%" align="center" valign="middle">
+    <a href="docs/pages/COLLAB.md">
+        <img src="docs/assets/svg/pages/collaboration_panel.svg" width="200px" alt="Collaboration navigation panel" />
+    </a>
+</td>
+
 <!-- RIGHT: CONTACT -->
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 
 <h2>📫 Contact</h2>
 
 <br>
+
+<a href="https://github.com/codewithsanju-ai">
+  <img src="https://img.shields.io/badge/GitHub-codewithsanju--ai-181717?style=for-the-badge&logo=github" alt="GitHub profile link">
+</a>
+<br><br>
 
 <a href="mailto:kushwahasanjay1026@gmail.com">
   <img src="https://img.shields.io/badge/email-kushwahasanjay1026@gmail.com-red?style=for-the-badge&logo=gmail" alt="Email contact link">
@@ -205,18 +229,13 @@ I’m open to collaborating on:
 <a href="https://www.linkedin.com/in/kushwaha-sanjay/">
   <img src="https://img.shields.io/badge/linkedin-kushwaha--sanjay-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn profile link">
 </a>
-<br><br>
-
-<a href="https://github.com/codewithsanju-ai">
-  <img src="https://img.shields.io/badge/github-codewithsanju--ai-181717?style=for-the-badge&logo=github" alt="GitHub profile link">
-</a>
 
 </td>
 
 </tr>
 </table>
 
-[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/codewithsanju-ai)
+[![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/codewithsanju-ai)
 
 <p align="center">
 ⚡ Learning data science and building projects, one dataset at a time
@@ -224,6 +243,13 @@ I’m open to collaborating on:
 <p align="center">
 Star ⭐ the repos if they helped you!
 </p>
+
+<p align="center">
+  <a href="./docs/pages/PROJECTS.md">Projects</a> ·
+  <a href="./docs/pages/DOMAINS.md">Domains</a> ·
+  <a href="./docs/pages/COLLAB.md">Collaboration</a>
+</p>
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100" alt="Profile footer wave"/>
