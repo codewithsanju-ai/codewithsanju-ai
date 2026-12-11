@@ -1,16 +1,24 @@
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Sanjay%20Kushwaha&fontSize=70&animation=twinkling" alt="Sanjay Kushwaha profile header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:006b1f,100:00ff41&height=200&section=header&text=TOXIC%20DOOMSDAY&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Sanjay%20Kushwaha&descAlignY=60&descSize=24" alt="Doomsday Protocol header" />
 </p>
 
-<!-- Title -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/codewithsanju-ai/codewithsanju-ai/main/doomsday-hero-green.svg" width="100%" alt="Animated doomsday banner with an original hooded survivor and a ticking clock" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39ff14&center=true&vCenter=true&width=700&lines=%3E+SYSTEM+STATUS%3A+END+OF+THE+WORLD;%3E+SURVIVOR%3A+Sanjay+Kushwaha;%3E+MISSION%3A+Data+Science+%7C+AI+%7C+ML;%3E+LOADING+projects...+100%25" alt="Typing animation" />
+  </a>
+</p>
+
 <h3 align="center">
     <samp>
-        &gt; Hey There!, I am
+        &gt; Survivor ID:
         <b><a target="_blank" href="https://www.linkedin.com/in/kushwaha-sanjay/">Sanjay Kushwaha</a></b>
     </samp>
 </h3>
-
-<br>
 
 <p align="center">
 <samp>
@@ -20,13 +28,13 @@
 
 <p align="center">
   <a href="https://github.com/codewithsanju-ai?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-repositories-22c55e?style=flat-square&logo=github" alt="GitHub repositories" />
+    <img src="https://img.shields.io/badge/GitHub-repositories-00ff41?style=flat-square&logo=github" alt="GitHub repositories" />
   </a>
   <a href="https://github.com/codewithsanju-ai/codewithsanju-ai">
-    <img src="https://img.shields.io/badge/profile%20repo-README-a78bfa?style=flat-square&logo=github" alt="Profile repository badge" />
+    <img src="https://img.shields.io/badge/profile%20repo-README-006b1f?style=flat-square&logo=github" alt="Profile repository badge" />
   </a>
   <a href="mailto:kushwahasanjay1026@gmail.com">
-    <img src="https://img.shields.io/badge/open%20to-collaboration-f59e0b?style=flat-square" alt="Open to collaboration" />
+    <img src="https://img.shields.io/badge/open%20to-collaboration-7dff4a?style=flat-square" alt="Open to collaboration" />
   </a>
 </p>
 
@@ -41,7 +49,7 @@
 [![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/codewithsanju-ai)
 
 <!-- About -->
-<h3 align="center">👨‍💻 About Me</h3>
+<h3 align="center">☢️ Survivor Log</h3>
 
 <p align="center">
   <samp>
@@ -52,7 +60,7 @@
 
 [![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/codewithsanju-ai)
 
-# 🛠 Technologies, Projects, and Domains
+# ☠️ Arsenal, Missions, and Territories
 
 <table border="0" cellspacing="10" cellpadding="0">
 <tr>
@@ -60,7 +68,7 @@
 <!-- LEFT: TOOLS -->
 <td width="420" valign="top" align="center">
 
-<h3>🛠 Technologies</h3>
+<h3>🔥 Arsenal</h3>
 <br>
 
 <table align="center" cellspacing="0" cellpadding="6">
@@ -106,7 +114,7 @@
 <!-- PROJECTS -->
 <td width="260" valign="top" align="center">
 
-<h3>🧪 Projects</h3>
+<h3>💀 Missions</h3>
 <br>
 
 <div align="left">
@@ -128,7 +136,7 @@
 <!-- DOMAINS -->
 <td width="260" valign="top" align="center">
 
-<h3>🧠 Domains</h3>
+<h3>🗺 Territories</h3>
 <br>
 
 <div align="left">
@@ -155,18 +163,18 @@
 
 [![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/codewithsanju-ai)
 
-### 📊 Vital Statistics
+### 📡 Vital Statistics
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codewithsanju-ai&theme=radical" alt="Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codewithsanju-ai&theme=dark&background=000A02&ring=00ff41&fire=7dff4a&currStreakLabel=39ff14&border=006b1f" alt="Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codewithsanju-ai&theme=radical" alt="GitHub profile contribution summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codewithsanju-ai&theme=dark" alt="GitHub profile contribution summary" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=codewithsanju-ai&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Views" />
+  <img src="https://komarev.com/ghpvc/?username=codewithsanju-ai&label=SURVIVORS%20VISITED&color=00ff41&style=flat-square" alt="Views" />
 </p>
 
 [![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/codewithsanju-ai)
@@ -177,7 +185,7 @@
 <!-- LEFT: COLLAB -->
 <td width="50%" valign="top">
 
-<h2>🤝 Collaboration</h2>
+<h2>🤝 Join the Resistance</h2>
 
 I’m open to collaborating on:
 
@@ -192,12 +200,12 @@ I’m open to collaborating on:
 <!-- RIGHT: CONTACT -->
 <td width="50%" valign="top" align="center">
 
-<h2>📫 Contact</h2>
+<h2>📫 Send a Signal</h2>
 
 <br>
 
 <a href="mailto:kushwahasanjay1026@gmail.com">
-  <img src="https://img.shields.io/badge/email-kushwahasanjay1026@gmail.com-red?style=for-the-badge&logo=gmail" alt="Email contact link">
+  <img src="https://img.shields.io/badge/email-kushwahasanjay1026@gmail.com-brightgreen?style=for-the-badge&logo=gmail" alt="Email contact link">
 </a>
 <br><br>
 
@@ -218,12 +226,12 @@ I’m open to collaborating on:
 [![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/codewithsanju-ai)
 
 <p align="center">
-⚡ Learning data science and building projects, one dataset at a time
+⚡ The world may end, but the datasets keep coming. Learning data science, one dataset at a time.
 </p>
 <p align="center">
-Star ⭐ the repos if they helped you!
+Star ⭐ the repos if they helped you survive!
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100" alt="Profile footer wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:006b1f,100:000000&height=100&section=footer" alt="Profile footer wave"/>
 </p>
